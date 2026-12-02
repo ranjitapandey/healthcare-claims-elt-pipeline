@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadAndDeleteRaw",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:GetObjectTagging", "s3:DeleteObject"],
+      "Resource": "arn:aws:s3:::claims-pipeline-53875/raw/*"
+    },
+    {
+      "Sid": "WriteQuarantine",
+      "Effect": "Allow",
+      "Action": ["s3:PutObject", "s3:PutObjectTagging"],
+      "Resource": "arn:aws:s3:::claims-pipeline-53875/quarantine/*"
+    }
+  ]
+}
